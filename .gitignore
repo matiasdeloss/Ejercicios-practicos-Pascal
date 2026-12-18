@@ -1,0 +1,12 @@
+# Free Pascal build artifacts
+*.exe
+*.o
+*.ppu
+
+# Runtime generated data files
+*.dat
+*.txt
+
+# Local chat logs and session handoff notes (private)
+historial_chat_completo.md
+contexto_chat_pascal.md
