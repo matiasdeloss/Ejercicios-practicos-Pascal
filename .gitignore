@@ -7,6 +7,7 @@
 *.dat
 *.txt
 
-# Local chat logs and session handoff notes (private)
+# Local chat logs, session notes, and personal study guide (private)
 historial_chat_completo.md
 contexto_chat_pascal.md
+guia_final_pascal.md
